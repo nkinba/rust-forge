@@ -1,5 +1,3 @@
-use std::cell::UnsafeCell;
-
 use nknb_ringbuf::buf::RingBuf;
 
 fn main() {
